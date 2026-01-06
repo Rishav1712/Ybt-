@@ -2,6 +2,12 @@
 // public/index.php - minimal router for auth flows
 require_once __DIR__ . '/../app/bootstrap.php';
 require_once __DIR__ . '/../app/controllers/AuthController.php';
+require_once __DIR__ . '/../app/controllers/ProductController.php';
+require_once __DIR__ . '/../app/controllers/AdminProductController.php';
+require_once __DIR__ . '/../app/controllers/AdminOrderController.php';
+require_once __DIR__ . '/../app/controllers/CheckoutController.php';
+require_once __DIR__ . '/../app/controllers/DownloadController.php';
+require_once __DIR__ . '/../app/services/PaymentService.php';
 
 $uri = parse_url($_SERVER['REQUEST_URI'], PHP_URL_PATH);
 $method = $_SERVER['REQUEST_METHOD'];
@@ -112,6 +118,12 @@ if ($uri === '/download' && $method === 'GET') {
     $token = $_GET['token'] ?? '';
     $d = new DownloadController($pdo);
     $d->download($token);
+    exit;
+}
+
+// Dev helper: generate CSRF token for a form (for testing only)
+if ($uri === '/_tools/get_csrf' && $method === 'GET') {
+    require_once __DIR__ . '/../scripts/get_csrf.php';
     exit;
 }
 

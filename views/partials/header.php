@@ -19,7 +19,7 @@ if (!empty($_SESSION['user_id'])) {
 <body>
 <header class="site-header">
   <div class="container nav">
-    <div class="brand"><a href="/">YBT Digital</a></div>
+    <div class="brand"><a href="/"><img src="/assets/images/product-placeholder.svg" alt="logo" style="height:30px;vertical-align:middle;margin-right:.5rem">YBT Digital</a></div>
     <nav>
       <a href="/products">Products</a>
       <?php if ($user): ?>

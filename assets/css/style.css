@@ -1,0 +1,39 @@
+/* assets/css/style.css - simple responsive demo theme */
+:root{
+  --bg:#f7fafc; --card:#ffffff; --muted:#6b7280; --accent:#0066ff; --accent-2:#0ea5a4; --maxw:1100px;
+  --radius:8px; --shadow: 0 6px 18px rgba(16,24,40,0.08);
+  --font-sans: -apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,"Noto Sans",sans-serif;
+}
+*{box-sizing:border-box}
+body{margin:0;font-family:var(--font-sans);background:var(--bg);color:#111827;line-height:1.5}
+.container{max-width:var(--maxw);margin:0 auto;padding:1rem}
+.site-header{background:linear-gradient(90deg,#fff, #fbfdff);border-bottom:1px solid rgba(0,0,0,0.04);}
+.site-header .nav{display:flex;align-items:center;justify-content:space-between;padding:0.8rem 1rem}
+.brand a{font-weight:700;color:var(--accent);text-decoration:none;font-size:1.1rem}
+nav a{margin-left:1rem;color:var(--muted);text-decoration:none}
+nav a:hover{color:var(--accent)}
+.hero{background:linear-gradient(180deg,#ecfeff 0%, #ffffff 100%);padding:3rem 0;border-radius:var(--radius);margin:1rem 0}
+.hero h1{margin:0 0 .5rem 0;font-size:2rem}
+.button{display:inline-block;background:var(--accent);color:#fff;padding:.6rem .9rem;border-radius:6px;text-decoration:none}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:1rem;margin:1rem 0}
+.card{background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow);padding:1rem}
+.card h3{margin:0 0 .5rem 0}
+.meta{color:var(--muted);font-size:0.95rem;margin-bottom:.5rem}
+.site-footer{padding:2rem 0;color:var(--muted);text-align:center;margin-top:2rem}
+.admin table{width:100%;border-collapse:collapse}
+.admin th,.admin td{padding:.6rem;border-bottom:1px solid rgba(0,0,0,0.05)}
+.product-hero{display:flex;gap:1rem;align-items:flex-start}
+.product-hero .gallery{flex:1}
+.product-hero .details{flex:1}
+.price{font-size:1.5rem;color:var(--accent-2);font-weight:700}
+@media(max-width:700px){
+  .product-hero{flex-direction:column}
+  .site-header .nav{flex-direction:column;align-items:flex-start}
+}
+/* small utilities */
+.text-muted{color:var(--muted);font-size:.95rem}
+.small{font-size:.9rem}
+/* make forms nicer */
+form input[type=text], form input[type=email], form input[type=number], form input[type=password], form textarea{width:100%;padding:.6rem;border:1px solid #e6e9ef;border-radius:6px}
+button{background:var(--accent);color:#fff;border:none;padding:.6rem .9rem;border-radius:6px;cursor:pointer}
+button.secondary{background:#eaeef8;color:#111}

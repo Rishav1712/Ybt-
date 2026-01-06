@@ -8,7 +8,8 @@ class Mailer
     protected $from;
     protected $smtp;
 
-    public function __construct(array $smtpConfig = [])
+    // Accept either an array of SMTP settings or a string for the from-address
+    public function __construct($smtpConfig = [])
     {
         // Accept either an array of SMTP settings or a string for the from-address
         if (is_array($smtpConfig)) {

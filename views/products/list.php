@@ -1,8 +1,3 @@
-<!doctype html>
-<html>
-<head><meta charset="utf-8"><title>Products</title></head>
-<body>
-<h1>Products</h1>
 <?php include __DIR__ . '/../partials/header.php'; ?>
 
 <section class="hero">
