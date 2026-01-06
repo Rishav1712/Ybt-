@@ -1,0 +1,10 @@
+/.env
+/config/config.php
+/storage/
+/vendor/
+.idea/
+.vscode/
+/.phpunit.result.cache
+/.DS_Store
+node_modules/
+/.env.docker
