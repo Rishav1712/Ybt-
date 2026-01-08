@@ -1,0 +1,47 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="stylesheet" href="/assets/css/style.css">
+  <script src="/assets/js/main.js" defer></script>
+</head>
+<body>
+<header class="site-header">
+  <div class="container nav">
+    <div class="brand"><a href="/"><img src="/assets/images/product-placeholder.svg" alt="logo" style="height:30px;vertical-align:middle;margin-right:.5rem">YBT Digital</a></div>
+    <nav>
+      <a href="/products">Products</a>
+              <a href="/auth/login">Login</a>
+          </nav>
+  </div>
+</header>
+<main class="container">
+
+<div class="card product-hero">
+  <div class="gallery">
+    <img src="/assets/images/product-placeholder.svg" alt="product" style="width:100%;border-radius:8px">
+  </div>
+  <div class="details">
+    <h1>Demo Product</h1>
+    <p class="text-muted small">A demo product for testing</p>
+    <p class="price">19.99 INR</p>
+
+          <h4>Included files</h4>
+      <ul>
+              <li>sample-demo.txt (0 KB)</li>
+            </ul>
+    
+    <form method="post" action="/checkout/buy" data-validate="true">
+      <input type="hidden" name="product_id" value="3">
+      <input type="hidden" name="csrf_token" value="49617f3bd38eda38fc3d6169e1a24e28">      <button type="submit">Buy Now</button>
+    </form>
+  </div>
+</div>
+
+</main>
+<footer class="site-footer">
+  <div class="container">© YBT Digital — All rights reserved.</div>
+</footer>
+</body>
+</html>
